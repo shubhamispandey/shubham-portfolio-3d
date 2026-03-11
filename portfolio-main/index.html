@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Shubham Pandey - Web Developer Portfolio"
+    />
+    <meta
+      name="keywords"
+      content="web developer, portfolio, projects, Shubham Pandey"
+    />
+    <meta name="author" content="Shubham Pandey" />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="preconnect" href="https://s3.amazonaws.com" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Poppins&family=Prata&family=Roboto&display=swap&"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.rawgit.com/michalsnik/aos/2.1.1/dist/aos.css"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="./assets/favicon.svg" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+      integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/mystyle.css" />
+
+    <title>Shubham Pandey | Web Developer</title>
+  </head>
+
+  <body>
+    <div class="loader">
+      <section>
+        <div class="spinner icon-spinner-5" aria-hidden="true"></div>
+      </section>
+    </div>
+
+    <!-- <div class="intro">
+      <div class="intro-text">
+        <h1 class="hide">
+          <span class="text">Crafting Innovation</span>
+        </h1>
+        <h1 class="hide">
+          <span class="text">For Tech Enthusiasts</span>
+        </h1>
+        <h1 class="hide">
+          <span class="text">Everywhere.</span>
+        </h1>
+      </div>
+    </div> -->
+    <!-- <div class="slider"></div> -->
+    <div class="parent">
+      <div id="particles-js" class="particles-js"></div>
+      <!-- navigation mobile -->
+      <div>
+        <div class="nav-mobile">
+          <nav class="menu">
+            <input
+              type="checkbox"
+              class="menu-open"
+              name="menu-open"
+              id="menu-open"
+            />
+            <label class="menu-open-button" for="menu-open">
+              <span class="hamburger hamburger-1"></span>
+              <span class="hamburger hamburger-2"></span>
+              <span class="hamburger hamburger-3"></span>
+            </label>
+
+            <a
+              aria-label="Visit menu-item-home"
+              href="/#home"
+              class="menu-item"
+            >
+              <i class="fas fa-home"></i
+            ></a>
+            <a
+              aria-label="Visit menu-item-about"
+              href="/#about"
+              class="menu-item"
+            >
+              <i class="far fa-user"></i>
+            </a>
+            <a
+              aria-label="Visit menu-item-portfolio"
+              href="/#portfolio"
+              class="menu-item"
+            >
+              <i class="fas fa-laptop-code"></i
+            ></a>
+            <a
+              aria-label="Visit menu-item-contact"
+              href="/#contact"
+              class="menu-item"
+            >
+              <i class="far fa-envelope"></i>
+            </a>
+          </nav>
+
+          <svg class="svg" xmlns="http://www.w3.org/2000/svg" version="1.1">
+            <defs>
+              <filter id="shadowed-goo">
+                <feGaussianBlur
+                  in="SourceGraphic"
+                  result="blur"
+                  stdDeviation="10"
+                />
+                <feColorMatrix
+                  in="blur"
+                  values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7"
+                  result="goo"
+                />
+                <feGaussianBlur in="goo" stdDeviation="3" result="shadow" />
+                <feColorMatrix
+                  in="shadow"
+                  values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 -0.2"
+                  result="shadow"
+                />
+                <feOffset in="shadow" dx="1" dy="1" result="shadow" />
+                <feComposite in2="shadow" in="goo" result="goo" />
+                <feComposite in2="goo" in="SourceGraphic" result="mix" />
+              </filter>
+              <filter id="goo">
+                <feGaussianBlur
+                  in="SourceGraphic"
+                  result="blur"
+                  stdDeviation="10"
+                />
+                <feColorMatrix
+                  in="blur"
+                  values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7"
+                  result="goo"
+                />
+                <feComposite in2="goo" in="SourceGraphic" result="mix" />
+              </filter>
+            </defs>
+          </svg>
+        </div>
+
+        <nav>
+          <div class="nav">
+            <div class="row">
+              <button class="btn btn__menu" aria-label="Menu">
+                <span class="inner"></span>
+              </button>
+              <div class="nav__dropdown">
+                <ul class="nav__list">
+                  <li class="nav__item">
+                    <a aria-label="Visit menu-item-home" href="/#home">home</a>
+                  </li>
+                  <li class="nav__item">
+                    <a aria-label="Visit menu-item-about" href="/#about"
+                      >about</a
+                    >
+                  </li>
+                  <li class="nav__item">
+                    <a aria-label="Visit menu-item-portfolio" href="/#portfolio"
+                      >Projects</a
+                    >
+                  </li>
+                  <li class="nav__item">
+                    <a aria-label="Visit menu-item-contact" href="/#contact"
+                      >contact</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+    <!-- header -->
+    <header class="header-section section offcanvas__wrap" id="home">
+      <div class="wrapper">
+        <div class="header">
+          <div class="col col-5">
+            <div>
+              <h1>Hi I'm <span class="title-name">Shubham</span>!</h1>
+            </div>
+            <div class="header__icons row">
+              <ul class="header__list row">
+                <li class="header__item col-auto">
+                  <a
+                    aria-label="Visit linkedin profile"
+                    href="https://www.linkedin.com/in/shubham-pandey-5172281b2/"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    ><i class="fab fa-linkedin-in"></i>
+                  </a>
+                </li>
+                <li class="header__item col-auto">
+                  <a
+                    aria-label="Visit github profile"
+                    href="https://github.com/shubhamispandey"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    ><i class="fab fa-github"></i>
+                  </a>
+                </li>
+                <li class="header__item col-auto">
+                  <a
+                    aria-label="Visit twitter profile"
+                    href="https://twitter.com/shubham_057"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    ><i class="fab fa-twitter"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="scroll-type1"></div>
+        </div>
+      </div>
+      <div class="header_resume">
+        <a
+          aria-label="Visit Resume on drive"
+          target="_blank"
+          href="https://drive.google.com/file/d/13uVOO8M_hivtjLwpJpFys1bra2-P--0e/view?usp=drivesdk"
+          ><i class="fa-solid fa-circle-chevron-left"></i> View my resume
+        </a>
+      </div>
+    </header>
+
+    <button class="btn btn__contact" aria-label="Contact">
+      <span class="scroll__hint scroll__hint--right">contact</span>
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink"
+        width="80px"
+        height="214px"
+      >
+        <path
+          fill-rule="evenodd"
+          fill="#2B3C51"
+          d="M37.986,141.782 C17.296,118.013 20.556,127.799 10.392,121.783 C10.332,152.499 7.895,183.560 9.599,214.014 C12.523,199.744 11.775,178.588 15.277,164.938 C18.466,150.582 25.904,143.732 37.986,141.782 L37.986,141.782 Z"
+        />
+        <path
+          fill-rule="evenodd"
+          fill="#2B3C51"
+          d="M37.580,72.194 C16.845,95.955 20.111,86.172 9.926,92.187 C9.866,61.480 7.424,30.430 9.131,-0.014 C12.062,14.250 11.312,35.400 14.822,49.046 C18.018,63.397 25.472,70.245 37.580,72.194 L37.580,72.194 Z"
+        />
+        <path
+          fill-rule="evenodd"
+          fill="#2B3C51"
+          d="M40.000,72.000 C62.091,72.000 80.000,87.670 80.000,107.000 C80.000,126.330 62.091,142.000 40.000,142.000 C17.909,142.000 0.000,126.330 0.000,107.000 C0.000,87.670 17.909,72.000 40.000,72.000 Z"
+        />
+      </svg>
+    </button>
+
+    <button class="btn btn__about" aria-label="About">
+      <span class="scroll__hint scroll__hint--left">About</span>
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink"
+        width="80px"
+        height="80px"
+      >
+        <path
+          fill-rule="evenodd"
+          fill="#2B3C51"
+          d="M40.000,-0.000 C62.091,-0.000 80.000,17.909 80.000,40.000 C80.000,62.091 62.091,80.000 40.000,80.000 C17.909,80.000 -0.000,62.091 -0.000,40.000 C-0.000,17.909 17.909,-0.000 40.000,-0.000 Z"
+        />
+      </svg>
+    </button>
+
+    <main>
+      <section class="section" id="about" data-letter="Experience">
+        <div class="wrapper">
+          <div class="about">
+            <div class="row row--column">
+              <div
+                class="col-8 about__profile"
+                data-aos="fade-right"
+                data-aos-duration="1500"
+              >
+                <div class="about__intro">
+                  <h2>About Me</h2>
+                  <div class="row">
+                    <div class="profile-image col-3">
+                      <img src="./assets/shubham.webp" alt="" />
+                    </div>
+                    <div class="col-9">
+                      <p>
+                        I am a Software Development Engineer at Jio Platforms,
+                        focused on building scalable solutions and optimizing
+                        performance using microfrontend architectures.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="about__skills">
+                  <h2>Skills</h2>
+                  <ul class="row about__skills__list">
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="Single-spa: A microfrontend framework"
+                    >
+                      <img
+                        src="./assets/skills/single-spa.png"
+                        alt="Single-spa"
+                      />
+                    </li>
+
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="Next.js: React framework for server-side rendering"
+                    >
+                      <img src="./assets/skills/016-next.png" alt="Next.js" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="Redux: State management library for JavaScript apps"
+                    >
+                      <img src="./assets/skills/017-redux.png" alt="Redux" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="Node.js: JavaScript runtime built on Chrome's V8 engine"
+                    >
+                      <img src="./assets/skills/018-node.png" alt="Node.js" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="React: JavaScript library for building user interfaces"
+                    >
+                      <img src="./assets/skills/009-react.png" alt="React" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="JavaScript: Programming language of the web"
+                    >
+                      <img src="./assets/skills/007-js.png" alt="JavaScript" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="Java: Object-oriented programming language"
+                    >
+                      <img src="./assets/skills/java.png" alt="Java" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="HTML: Standard markup language for web pages"
+                    >
+                      <img src="./assets/skills/006-html.png" alt="HTML" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="CSS: Style sheet language for designing web pages"
+                    >
+                      <img src="./assets/skills/005-css.png" alt="CSS" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="TypeScript: JavaScript with static types"
+                    >
+                      <img
+                        src="./assets/skills/typescript.png"
+                        alt="TypeScript"
+                      />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="Sass: CSS preprocessor with variables and mixins"
+                    >
+                      <img src="./assets/skills/008-sass.png" alt="Sass" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="MySQL: Relational database management system"
+                    >
+                      <img src="./assets/skills/mysql.png" alt="MySQL" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="MongoDB: NoSQL document database"
+                    >
+                      <img src="./assets/skills/mongo.png" alt="MongoDB" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="Responsive Design: Adapts layout to different devices"
+                    >
+                      <img
+                        src="./assets/skills/010-responsive.png"
+                        alt="Responsive Design"
+                      />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="npm: Node.js package manager"
+                    >
+                      <img src="./assets/skills/npm.png" alt="npm" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="C++: Object-oriented programming language"
+                    >
+                      <img src="./assets/skills/c++.png" alt="C++" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="Command Line: Text interface for interacting with your computer"
+                    >
+                      <img
+                        src="./assets/skills/011-command-window.png"
+                        alt="Command Line"
+                      />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="GitHub: Platform for version control and collaboration"
+                    >
+                      <img src="./assets/skills/001-github.png" alt="GitHub" />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="Adobe Illustrator: Vector graphics editor"
+                    >
+                      <img
+                        src="./assets/skills/014-adobe-illustrator.png"
+                        alt="Adobe Illustrator"
+                      />
+                    </li>
+                    <li
+                      class="col-2 skill-item"
+                      data-aos="zoom-in"
+                      data-aos-duration="3000"
+                      data-tooltip="Adobe Photoshop: Image editing software"
+                    >
+                      <img
+                        src="./assets/skills/015-adobe-photoshop.png"
+                        alt="Adobe Photoshop"
+                      />
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div
+                class="col-4 about__personal"
+                data-aos="fade-left"
+                data-aos-duration="1500"
+              >
+                <div class="about__courses">
+                  <h3>About Me</h3>
+                  <ul class="courses__list">
+                    <p>
+                      As a front-end developer, I specialize in building
+                      scalable, efficient web platforms and have led
+                      enterprise-level projects focused on modular and
+                      high-performance architectures.
+                    </p>
+                    <p>
+                      I have delivered secure, scalable solutions using React,
+                      Next.js, Redux, and CSS, while enabling effective team
+                      collaboration through microfrontend architectures.
+                    </p>
+                    <p>
+                      My goal is to enhance system design, improve data
+                      traceability, and solve complex challenges to meet
+                      business needs and support growth.
+                    </p>
+                  </ul>
+
+                  <div class="exp">
+                    <h2>Experience</h2>
+                    <div class="exp__item">
+                      <div class="exp__item-desc">
+                        <h3>
+                          <a href="https://www.jio.com/" target="_blank"
+                            >Jio Platforms Ltd.</a
+                          >
+                        </h3>
+                        <p>Oct 2023 - Present</p>
+                      </div>
+                      <p class="exp__item-role">Software Developer</p>
+                    </div>
+                    <div class="exp__item">
+                      <div class="exp__item-desc">
+                        <h3>
+                          <a href="https://www.koinx.com/" target="_blank"
+                            >Koinx</a
+                          >
+                        </h3>
+                        <p>Feb 2023 - Aug 2023</p>
+                      </div>
+                      <p class="exp__item-role">Frontend Developer</p>
+                    </div>
+                    <div class="exp__item">
+                      <div class="exp__item-desc">
+                        <h3>
+                          <a href="https://www.bss-at.com/" target="_blank"
+                            >BSS</a
+                          >
+                        </h3>
+                        <p>May 2021 - May 2022</p>
+                      </div>
+                      <p class="exp__item-role">React Js Developer</p>
+                    </div>
+                    <div class="exp__item">
+                      <div class="exp__item-desc">
+                        <h3>
+                          <a
+                            href="https://www.linkedin.com/company/prepmaestro/about/"
+                            target="_blank"
+                            >PrepMaestro</a
+                          >
+                        </h3>
+                        <p>Feb 2022 - Aug 2022</p>
+                      </div>
+                      <p class="exp__item-role">Front End Developer</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="portfolio" data-letter="Projects">
+        <div class="portfolio">
+          <div class="wrapper">
+            <h2 class="section-title">Projects</h2>
+            <p class="portfolio__description">
+              Below you can see some projects We've been working on lately.
+            </p>
+            <ul class="portfolio__list row">
+              <li
+                class="portfolio__item col-4"
+                data-aos="zoom-in"
+                data-aos-duration="1500"
+              >
+                <div class="image__container">
+                  <img src="assets/project/TravelAdvisory.png" alt="" />
+                  <div>
+                    <div class="overlay">
+                      <div class="overlay__title">
+                        <i class="fas fa-chevron-circle-right"></i>
+                        <h3>Travel Advisory <span>(Hotels)</span></h3>
+                      </div>
+                      <p>
+                        This project is a react application built by using
+                        Travel Advisory Api from RapidApi and Google Map Api
+                        from Google Cloud
+                      </p>
+                      <a
+                        aria-label="Visit github project"
+                        href="https://github.com/shubhamispandey/React-Travel-Advisory"
+                        ><i class="fa-brands fa-github"></i
+                      ></a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="portfolio__item col-4"
+                data-aos="zoom-in"
+                data-aos-duration="1500"
+              >
+                <div class="image__container">
+                  <img src="assets/project/Crypto.png" alt="" />
+                  <div>
+                    <div class="overlay">
+                      <div class="overlay__title">
+                        <i class="fas fa-chevron-circle-right"></i>
+                        <h3>CryptoVerse <span>(crypto currencies)</span></h3>
+                      </div>
+                      <p>
+                        CryptoVerse is a free application which shows the latest
+                        crypto currency and crypto news
+                      </p>
+                      <a
+                        aria-label="Visit github project"
+                        href="https://github.com/shubhamispandey/CryptoVerse"
+                        ><i class="fa-brands fa-github"></i
+                      ></a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="portfolio__item col-4"
+                data-aos="zoom-in"
+                data-aos-duration="1500"
+              >
+                <div class="image__container">
+                  <img src="./assets/project/weather.png" alt="" />
+                  <div>
+                    <div class="overlay">
+                      <div class="overlay__title">
+                        <i class="fas fa-chevron-circle-right"></i>
+                        <h3>Weather <span>(Search Weather)</span></h3>
+                      </div>
+                      <p>Search for the weather of different cities</p>
+                      <a
+                        aria-label="Visit github project"
+                        href="https://github.com/shubhamispandey/React-weather-app"
+                        ><i class="fa-brands fa-github"></i
+                      ></a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="portfolio__item col-4"
+                data-aos="zoom-in"
+                data-aos-duration="1500"
+              >
+                <div class="image__container">
+                  <img src="assets/project/natours.JPG" alt="" />
+                  <div>
+                    <div class="overlay">
+                      <div class="overlay__title">
+                        <i class="fas fa-chevron-circle-right"></i>
+                        <h3>Natours <span>(advanced site)</span></h3>
+                      </div>
+                      <p>
+                        Natours site is the advanced site created with love for
+                        the nature
+                      </p>
+                      <a
+                        aria-label="Visit github project"
+                        href="https://github.com/shubhamispandey/natoursadvancewebsite"
+                        ><i class="fa-brands fa-github"></i
+                      ></a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="portfolio__item col-4"
+                data-aos="zoom-in"
+                data-aos-duration="1500"
+              >
+                <div class="image__container">
+                  <img src="./assets/project/trillo.JPG" alt="" />
+                  <div>
+                    <div class="overlay">
+                      <div class="overlay__title">
+                        <i class="fas fa-chevron-circle-right"></i>
+                        <h3>Trillo <span>(Hotel Booking)</span></h3>
+                      </div>
+                      <p>Trillo Project is a Hotel Booking website Design.</p>
+                      <a
+                        aria-label="Visit github project"
+                        href="https://github.com/shubhamispandey/trillo"
+                        ><i class="fa-brands fa-github"></i
+                      ></a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="portfolio__item col-4"
+                data-aos="zoom-in"
+                data-aos-duration="1500"
+              >
+                <div class="image__container">
+                  <img src="./assets/project/food.JPG" alt="" />
+                  <div>
+                    <div class="overlay">
+                      <div class="overlay__title">
+                        <i class="fas fa-chevron-circle-right"></i>
+                        <h3>Food delivery App</h3>
+                      </div>
+                      <p>Food delivery design</p>
+                      <a
+                        aria-label="Visit github project"
+                        href="https://github.com/shubhamispandey/Food-express"
+                        ><i class="fa-brands fa-github"></i
+                      ></a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+            <a
+              aria-label="Visit all projects"
+              href="https://github.com/shubhamispandey"
+              style="color: lightcoral; font-weight: 600;"
+              >View All <i class="fa-solid fa-angle-right"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <div class="add-margin">
+        <div class="footer" id="contact">
+          <div class="row row--column">
+            <div class="container col-12">
+              <div class="footer__title">
+                <h2 class="col-auto">Contact</h2>
+                <button
+                  type="button"
+                  aria-label="Close"
+                  class="col-auto btn btn__circle"
+                >
+                  <i class="fas fa-times"></i>
+                </button>
+              </div>
+              <form action="https://formspree.io/f/mrgwoawg" method="post">
+                <input
+                  class="input__name"
+                  type="text"
+                  name="name"
+                  id="name"
+                  placeholder="Name"
+                  required
+                />
+                <input
+                  class="input__name"
+                  type="email"
+                  name="email"
+                  id="email"
+                  placeholder="E-mail"
+                  required
+                />
+                <textarea name="massage" placeholder="Message"></textarea>
+                <button class="btn btn__send" type="submit">Send</button>
+              </form>
+            </div>
+            <div class="col-12">
+              <p class="copyright">
+                &copy; 2024 Shubham Pandey | All Rights Reserved
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="copyright copyright--2">
+        &copy; 2024 Shubham Pandey | All Rights Reserved
+      </p>
+    </footer>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/js/all.min.js"
+      integrity="sha512-naukR7I+Nk6gp7p5TMA4ycgfxaZBJ7MO5iC3Fp6ySQyKFHOGfpkSZkYVWV5R7u7cfAicxanwYQ5D1e17EfJcMA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.5.1/gsap.min.js"
+      integrity="sha512-IQLehpLoVS4fNzl7IfH8Iowfm5+RiMGtHykgZJl9AWMgqx0AmJ6cRWcB+GaGVtIsnC4voMfm8f2vwtY+6oPjpQ=="
+      crossorigin="anonymous"
+    ></script>
+    <script src="./js/app.js"></script>
+
+    <script
+      src="https://code.jquery.com/jquery-3.5.1.min.js"
+      integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0="
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdn.rawgit.com/michalsnik/aos/2.1.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.19/lodash.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
